@@ -126,6 +126,7 @@
                 <div class="mega-menu-col">
                   <div class="mega-col-title green">Education Management System</div><a href="../ems/index.html">
                   <div class="mega-links-list">
+                    <a href="../ems/index.html" class="mega-sub-link">EMS Hub</a>
                     <a href="../ems/preschool.html" class="mega-sub-link">Pre-School EMS</a>
                     <a href="../ems/school.html" class="mega-sub-link">School EMS</a>
                     <a href="../ems/college.html" class="mega-sub-link">College EMS</a>
